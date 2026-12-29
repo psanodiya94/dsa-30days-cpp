@@ -384,3 +384,7 @@ If you find this repository helpful, please consider giving it a star ⭐
 Built with ❤️ for developers learning DSA on Linux.
 
 Remember: The key to mastering DSA is consistent practice and deep understanding. Take your time, use the provided CLI tools, read the extensive comments, and enjoy the learning journey!
+
+## Author
+
+Created and maintained by [Pradumn Sanodiya](https://github.com/psanodiya94).
